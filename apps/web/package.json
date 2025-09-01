@@ -9,6 +9,8 @@
     "serve": "modern serve",
     "new": "modern new",
     "lint": "biome check",
+    "lint:fix": "biome check --write",
+    "format": "biome format --write",
     "prepare": "simple-git-hooks",
     "upgrade": "modern upgrade"
   },
@@ -31,7 +33,6 @@
   "devDependencies": {
     "@modern-js/app-tools": "2.68.11",
     "@modern-js/tsconfig": "2.68.11",
-    "@biomejs/biome": "1.9.4",
     "typescript": "~5.7.3",
     "@types/jest": "~29.2.4",
     "@types/node": "~18.11.9",
